@@ -1,4 +1,4 @@
-# Projekt Definition
+# Project Definition
 
 This projekt definition is about how the project is being managed and the main goals.
 
